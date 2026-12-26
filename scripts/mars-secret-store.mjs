@@ -46,7 +46,7 @@ export const SECRET_STORE_MEMORY = "memory";
 
 /** Keychain service name; no spaces, so it needs no quoting for `security -i`. */
 export const KEYCHAIN_SERVICE = "openhands-agent-canvas";
-const KEYCHAIN_LABEL = "OpenHands Agent Canvas";
+const KEYCHAIN_LABEL = "Hands Agent Canvas";
 
 const SECRETS_FILENAME = "secrets.json";
 const SECRETS_FILE_VERSION = 1;

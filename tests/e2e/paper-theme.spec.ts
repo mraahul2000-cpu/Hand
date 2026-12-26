@@ -89,7 +89,7 @@ test("Paper selection persists and returning to Neutral restores typography and 
   await openMockPage(page, "/settings/app");
   const heading = page.locator("main").last().getByRole("heading").first();
   const themeInput = page.getByRole("combobox", { name: /color theme/i });
-  await expect(themeInput).toHaveValue("OpenHands-Neutral");
+  await expect(themeInput).toHaveValue("Hands-Neutral");
   const originalFont = await heading.evaluate(
     (el) => getComputedStyle(el).fontFamily,
   );
@@ -132,7 +132,7 @@ test("Paper selection persists and returning to Neutral restores typography and 
   });
   expect(await textContrast(save)).toBeGreaterThanOrEqual(4.5);
 
-  await selectTheme(page, "OpenHands-Neutral");
+  await selectTheme(page, "Hands-Neutral");
   await expect(heading).toHaveCSS("font-family", originalFont);
   await expect(page.locator("body")).toHaveCSS(
     "background-color",

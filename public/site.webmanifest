@@ -1,7 +1,7 @@
 {
-    "name": "OpenHands",
-    "short_name": "OpenHands",
-    "description": "OpenHands AI-powered development workspace.",
+    "name": "Hands",
+    "short_name": "Hands",
+    "description": "Hands AI-powered development workspace.",
     "start_url": "./",
     "scope": "./",
     "categories": ["productivity"],

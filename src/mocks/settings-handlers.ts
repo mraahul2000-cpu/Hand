@@ -408,7 +408,7 @@ const MOCK_CONVERSATION_SETTINGS_SCHEMA: NonNullable<
           key: "security_analyzer",
           label: "Security analyzer",
           description:
-            "Choose how OpenHands should analyze actions before asking for confirmation.",
+            "Choose how Hands should analyze actions before asking for confirmation.",
 
           section: "verification",
           section_label: "Verification",

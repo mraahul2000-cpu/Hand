@@ -121,7 +121,7 @@ override, not needed for normal use.
 First-time users get a four-step onboarding modal. To onboard an ACP agent:
 
 1. **Choose agent** — pick Claude Code, Codex, Gemini CLI, Pi, or OpenCode
-   instead of OpenHands. The choice is saved immediately to your backend's settings.
+   instead of Hands. The choice is saved immediately to your backend's settings.
 2. **Check backend** — confirms Agent Canvas can reach the Agent Server.
 3. **Set up credentials** — enter the provider's credentials. Beyond the API
    key (+ optional base URL), this step also collects the credentials a
@@ -245,7 +245,7 @@ grouping isolation is separate (agent-canvas#1016).
 
 Open **Settings → Agent** at any time:
 
-- **Agent** — switch between **OpenHands** and **ACP**.
+- **Agent** — switch between **Hands** and **ACP**.
 - **Preset** — pick a built-in provider (Claude Code, Codex, Gemini CLI, and,
   on a local backend, Pi or OpenCode) or **Custom** to point at any other ACP
   server.

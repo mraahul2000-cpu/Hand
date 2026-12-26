@@ -100,7 +100,7 @@ unsupported and often looks like a product bug.
 
 Owning repositories:
 
-- [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) (this repo) — Agent Canvas
+- [`mraahul2000-cpu/Hand`](https://github.com/mraahul2000-cpu/Hand) (this repo) — Hands, based on [Agent Canvas](https://github.com/OpenHands/OpenHands)
 - [`OpenHands/software-agent-sdk`](https://github.com/OpenHands/software-agent-sdk) — Python SDK and Agent Server
 - [`software-agent-sdk/clients/typescript`](https://github.com/OpenHands/software-agent-sdk/tree/main/clients/typescript) — `@openhands/typescript-client`
 - [`OpenHands/automation`](https://github.com/OpenHands/automation) — scheduling, webhooks, run history
@@ -398,7 +398,7 @@ for you.
 
 ## CSS isolation and host-app customization
 
-The standalone app and the exported provider/root wrapper now scope all bundled CSS under a dedicated shell element with the `data-agent-server-ui` attribute. That means Tailwind utilities, HeroUI component styles, xterm styles, and local CSS only apply inside the OpenHands UI subtree instead of leaking into a host app.
+The standalone app and the exported provider/root wrapper now scope all bundled CSS under a dedicated shell element with the `data-agent-server-ui` attribute. That means Tailwind utilities, HeroUI component styles, xterm styles, and local CSS only apply inside the Hands UI subtree instead of leaking into a host app.
 
 ### Embedding strategy
 

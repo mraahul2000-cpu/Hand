@@ -18,5 +18,5 @@ jobs:
     secrets: inherit
     uses: OpenHands/release-actions/.github/workflows/release-ready.yml@main
     with:
-      product-name: OpenHands Agent Canvas
+      product-name: Hands Agent Canvas
       slack-channel: '#proj-agent-canvas'
