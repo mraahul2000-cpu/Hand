@@ -150,7 +150,6 @@
     "react-router.config.ts",
     "playwright.mock-llm.config.ts",
     "tailwind.config.js",
-    "hero.ts",
-    ".github/workflows/mock-llm-e2e.yml"
+    "hero.ts"
   ]
 }
